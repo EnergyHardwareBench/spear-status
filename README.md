@@ -5,7 +5,7 @@ The third generation [Stanford Positron Electron Accelerating Ring (SPEAR3)](htt
 <img width="812" height="328" alt="image" src="https://github.com/user-attachments/assets/4528b980-a3f8-41f2-9fae-6e5156707c4e" />
 Image courtesy of the SLAC National Accelerator Lab
 
-The SPEAR3 ring keeps a circulating current of electrons which feeds SSRL's 24 beam-lines and 30 experimental end stations. The status of the beamlines and the current in the storage ring are [continuously published on a public site](https://www-ssrl.slac.stanford.edu/spear_status/). This is a widget for iOS that lets you monitor the SPEAR3 status directly from your phone. This is useful for both users during use of SSRL, and enthusiasts who want to follow along! It has not yet been modified for Android, but we'd welcome contributions that extend the widget to other platforms. 
+The SPEAR3 ring keeps a circulating current of electrons which feeds SSRL's 24 beam-lines and 30 experimental end stations. The status of the beamlines and the current in the storage ring are [continuously published on a public site](https://www-ssrl.slac.stanford.edu/spear_status/). This is a widget for iOS that lets you monitor the SPEAR3 status directly from your phone. This is useful for both users of SSRL, and enthusiasts who want to follow along! It has not yet been modified for Android, but we'd welcome contributions that extend the widget to other platforms. 
 
 ## How to Use the SPEAR3 Status Widget
 
