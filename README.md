@@ -7,10 +7,21 @@ Image courtesy of the SLAC National Accelerator Lab
 
 The SPEAR3 ring keeps a circulating current of electrons which feeds SSRL's 24 beam-lines and 30 experimental end stations. The status of the beamlines and the current in the storage ring are [continuously published on a public site](https://www-ssrl.slac.stanford.edu/spear_status/). This is a widget for iOS that lets you monitor the SPEAR3 status directly from your phone. This is useful for both users during use of SSRL, and enthusiasts who want to follow along! It has not yet been modified for Android, but we'd welcome contributions that extend the widget to other platforms. 
 
-# How to Use the SPEAR3 Status Widget
+## How to Use the SPEAR3 Status Widget
 
 > (1) Download [Scriptable](https://scriptable.app) on the App Store
-> (2) Create a new script and paste the contents of 
+> (2) Create a new script and paste the contents of [status.js](https://github.com/EnergyHardwareBench/spear-status/blob/main/status.js) into the script
+> (3) Name the script SPEAR3 Status, it's now ready to add to your phone
+
+## SPEAR3 Status Widget Options
+
+There are four ways to use the SPEAR3 widget. Three app sizes and a home-screen widget shown below. 
+
+<img width="1078" height="1190" alt="IMG_0379" src="https://github.com/user-attachments/assets/5fa1e8d1-620e-4c80-bbf1-51242505c386" />
+<img width="1085" height="557" alt="IMG_0378" src="https://github.com/user-attachments/assets/feb46f9c-fced-42f7-999f-8d7948ac791b" />
+<img width="564" height="535" alt="IMG_0377" src="https://github.com/user-attachments/assets/5bf920d6-eae3-4eb9-93ad-d7463cfd560f" />
+<img width="1177" height="329" alt="IMG_0376" src="https://github.com/user-attachments/assets/39980709-58b5-45d0-ac47-92ed3bee68cf" />
+
 
 
 
