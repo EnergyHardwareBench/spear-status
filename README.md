@@ -20,9 +20,9 @@ The SPEAR3 ring keeps a circulating current of electrons which feeds SSRL's 24 b
 There are four ways to use the SPEAR3 widget. Three app sizes and a home-screen widget shown below. 
 
 <p align="center">
-<img width="30%" alt="IMG_0379" src="https://github.com/user-attachments/assets/5fa1e8d1-620e-4c80-bbf1-51242505c386" />
-<img width="30%" alt="IMG_0378" src="https://github.com/user-attachments/assets/feb46f9c-fced-42f7-999f-8d7948ac791b" />
-<img width="30%" alt="IMG_0377" src="https://github.com/user-attachments/assets/5bf920d6-eae3-4eb9-93ad-d7463cfd560f" />
+<img width="20%" alt="IMG_0379" src="https://github.com/user-attachments/assets/5fa1e8d1-620e-4c80-bbf1-51242505c386" />
+<img width="40%" alt="IMG_0378" src="https://github.com/user-attachments/assets/feb46f9c-fced-42f7-999f-8d7948ac791b" />
+<img width="20%" alt="IMG_0377" src="https://github.com/user-attachments/assets/5bf920d6-eae3-4eb9-93ad-d7463cfd560f" />
 </p>
 
 
