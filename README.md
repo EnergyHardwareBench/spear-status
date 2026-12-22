@@ -26,5 +26,8 @@ There are four ways to use the SPEAR3 widget. Three app sizes and a home-screen 
 <img width="90%" alt="IMG_0376" src="https://github.com/user-attachments/assets/39980709-58b5-45d0-ac47-92ed3bee68cf" />
 </p>
 
+## Special Thanks
+
+Special thanks to the team at the SLAC National Accelerator Lab, the Stanford Synchrotron Radiation Lightsource, and the US Department of Energy Office of Basic Energy Sciences for their continued work in supporting scientific research and inquiries into the future of energy. 
 
 
