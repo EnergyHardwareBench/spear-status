@@ -23,6 +23,7 @@ There are four ways to use the SPEAR3 widget. Three app sizes and a home-screen 
 <img width="20%" alt="IMG_0379" src="https://github.com/user-attachments/assets/5fa1e8d1-620e-4c80-bbf1-51242505c386" />
 <img width="40%" alt="IMG_0378" src="https://github.com/user-attachments/assets/feb46f9c-fced-42f7-999f-8d7948ac791b" />
 <img width="20%" alt="IMG_0377" src="https://github.com/user-attachments/assets/5bf920d6-eae3-4eb9-93ad-d7463cfd560f" />
+<img width="1177" alt="IMG_0376" src="https://github.com/user-attachments/assets/39980709-58b5-45d0-ac47-92ed3bee68cf" />
 </p>
 
 
